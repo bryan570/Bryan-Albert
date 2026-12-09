@@ -1,109 +1,53 @@
-# The AI Productivity Paradox: Hype vs. Reality (2026)
+# Bryan Albert — Portfolio
 
-### Executive Analysis: Is AI Investment Translating into Real Productivity Gains?
+**Business analyst for operations, systems and AI.**
 
-**[View Interactive Tableau Dashboard Here](https://public.tableau.com/views/TheAIProductivityParadoxHypevs_Reality2026/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
+[View the portfolio →](https://bryan570.github.io/Bryan-Albert/)
 
-![Dashboard Preview — Workflow Redesign Score vs. Org-Wide ROI](assets/dashboard-preview.png)
-*Figure: View 3 — Workflow Redesign Score vs. ROI. Organizations with higher redesign scores cluster toward higher ROI outcomes, independent of investment size.*
+![Portfolio preview](assets/preview.png)
 
----
+I work the floor of an Amazon delivery station, finish a B.S. in Management Information Systems
+at Northwood University in December 2026, and evaluate AI models for Appen. This repository holds
+my portfolio site and the work it links to.
 
-## About This Project
+## Selected work
 
-This repository contains a Senior Business Analyst-style case study and interactive Tableau dashboard investigating one of the defining business questions of 2026: **is massive enterprise AI spend actually producing measurable productivity and financial returns?**
+| Project | What it is | Link |
+| --- | --- | --- |
+| Amazon financial analysis, 2021 to 2026 | Five-year model of cash flow, ratios and DuPont, forecasting, capital structure and cost of capital, asking whether a $220B capital plan is fundable | [Overview](amzn-financial-analysis.html) |
+| The Package Journey | Interactive field guide following one order through Amazon's fulfillment network as six decisions, built from public sources | [View](https://bryan570.github.io/package-journey/) |
+| The AI Productivity Paradox | Case study and three-view Tableau dashboard on why individual AI gains rarely become enterprise ROI | [Case study](case-study-ai-productivity-paradox.html) · [Full write-up](CASE_STUDY.md) · [Dashboard](https://public.tableau.com/views/TheAIProductivityParadoxHypevs_Reality2026/Dashboard1) |
+| Groundwork | Career guidance platform concept with a live landing page and waitlist | [View](https://bryan570.github.io/groundwork/) |
 
-The analysis reconciles conflicting research from Stanford HAI and McKinsey, and uses dashboard-driven evidence to identify the single strongest predictor of enterprise-level AI ROI.
+## In progress
 
-**Contents:**
-- [`CASE_STUDY.md`](CASE_STUDY.md) — full written case study
-- Interactive Tableau dashboard (linked above) — three-view exploration of investment, task-level gains, and workflow redesign vs. ROI
+- **ParcelDesk** — team capstone app tracking package custody in small apartment buildings. Django, PostgreSQL, Bootstrap, deployed on Render. I am the project manager.
+- **Watch Alerts** — serverless alerts pushing AMZN price moves, Amazon news and AWS announcements to iPhone and Apple Watch.
+- **Operations memo and AI business case** — two research work samples, on workforce transition and on ecommerce returns and packaging waste.
+- **AWS Certified AI Business Strategist (AIB-C01)** — in progress.
 
----
+## Files
 
-## 1. Executive Summary
+| File | What it is |
+| --- | --- |
+| `index.html` | The home page. Self-contained: its own styles and script, including the interactive hero network. |
+| `styles.css` | Shared styles for the two article pages. |
+| `amzn-financial-analysis.html` | Overview of the Amazon financial analysis. |
+| `case-study-ai-productivity-paradox.html` | The AI Productivity Paradox case study. |
+| `CASE_STUDY.md` | The same case study in Markdown. |
+| `resume.pdf` | Resume, linked from the home page. |
+| `assets/` | Preview image and the dashboard screenshot. |
 
-The central question facing every C-suite in 2026 is no longer *"should we invest in AI?"* — it is **"is our AI investment translating into real, measurable productivity gains?"**
+## About the site
 
-This case study interrogates that question directly, using a data-driven lens to reconcile two conflicting narratives dominating boardroom conversations:
+Static HTML, CSS and JavaScript with no framework and no build step, hosted on GitHub Pages. The
+home page has a network of labelled nodes that shifts with the pointer; it quiets down on phones
+and switches off entirely for anyone with reduced motion turned on.
 
-- **The Capex Reality:** Hyperscalers and enterprises have collectively committed hundreds of billions of dollars in 2026 to cloud infrastructure, GPU capacity, and enterprise software licensing to support AI adoption at scale.
-- **The ROI Reality:** Despite this unprecedented capital outlay, the majority of organizations report little to no measurable shift in **enterprise-wide** financial performance — a widening gap between what is being spent and what is being returned.
+Amazon projects use public sources only. Views are my own and do not represent Amazon.
 
-This disconnect — massive capital deployment against flat organizational ROI — is what we term **the AI Productivity Paradox**. This analysis uses public research (Stanford HAI, McKinsey) alongside a custom-built Tableau dashboard to identify *why* this paradox exists, and more importantly, *what separates the organizations who are winning from those who are not.*
+## Contact
 
-**Key takeaway:** The paradox is not evidence that AI doesn't work. It is evidence that **most organizations are deploying AI as a tool, not as a catalyst for redesigned workflows** — and that distinction is the single biggest predictor of ROI.
-
----
-
-## 2. The Problem (The Performance Paradox)
-
-On the surface, the data appears contradictory:
-
-- **Stanford HAI** reports substantial, localized productivity gains from generative AI tools at the *task* and *individual contributor* level:
-  - **+26%** productivity gains in software engineering tasks (code generation, debugging, documentation).
-  - **+50%** productivity gains in marketing tasks (content generation, campaign drafting, personalization at scale).
-- **McKinsey**, meanwhile, reports that approximately **80% of companies** using generative AI see **no material contribution to enterprise-level earnings** — flat corporate returns despite significant tool adoption.
-
-These findings are not actually in conflict — they are describing two different layers of the organization:
-
-| Layer | What the Data Shows | Why |
-|---|---|---|
-| **Individual / Task Level** | Strong, measurable gains (26–50%) | AI tools accelerate discrete, well-defined tasks performed by trained individuals |
-| **Corporate / Enterprise Level** | Flat or negligible ROI in ~80% of firms | Gains are absorbed, siloed, or lost due to unchanged processes, approval chains, and org structures around the tool |
-
-**The core issue: productivity gains generated by individuals are not automatically inherited by the organization.** A 26% faster developer or a 50% faster marketer only moves the needle on enterprise P&L if the surrounding workflow — handoffs, review cycles, staffing models, decision rights — is redesigned to actually capture and compound that speed. Without redesign, individual gains are absorbed as slack, not converted into output, cost reduction, or revenue.
-
-This is the Performance Paradox: **local acceleration without structural change produces no enterprise-level signal.**
-
----
-
-## 3. Key Findings from the Data
-
-The accompanying Tableau dashboard was built to test this hypothesis empirically across three complementary views:
-
-- **View 1 — Investment vs. Returns:** Plots capital/software investment intensity against realized enterprise ROI across surveyed organizations. Demonstrates that investment size alone shows **weak-to-no correlation** with financial return — disproving the assumption that "spend more, gain more."
-- **View 2 — Task-Level Gains by Function:** Breaks down productivity lift by department (software, marketing, customer service, operations) to confirm the Stanford HAI findings hold at the task level, validating that the underlying AI tools *do* work as advertised.
-- **View 3 — Workflow Redesign Score vs. ROI:** Cross-references each organization's degree of process/workflow redesign (role restructuring, new approval flows, changed team structures) against realized corporate ROI.
-
-**The headline finding:**
-
-> **A high Workflow Redesign Score — not the size of the AI investment — is the statistical driver of corporate ROI.**
-
-- Organizations in the **top quartile of Workflow Redesign** captured disproportionately higher enterprise ROI than the top quartile of *spend*, regardless of budget size.
-- Organizations that layered AI tools onto **unchanged legacy processes** clustered heavily in the flat/negligible ROI group identified by McKinsey — irrespective of how much they had invested.
-- The dashboard's regression view shows investment size explaining only a marginal share of ROI variance, while redesign score explains the majority — a direct, visual rebuttal to "buy the license, get the return" thinking.
-
----
-
-## 4. Strategic Recommendation
-
-For business leaders evaluating or defending an AI investment strategy, the data supports a clear, structured recommendation:
-
-- **Do not treat AI as a procurement decision.** Purchasing licenses or API access is necessary but not sufficient — it is the entry ticket, not the return driver.
-- **Prioritize workflow redesign over tool rollout.**
-  - Map existing processes *before* deployment to identify where AI removes a bottleneck versus where it simply speeds up a step that still gets stuck downstream.
-  - Redesign approval chains, review cycles, and handoffs to actually absorb the new speed of AI-assisted work.
-- **Restructure teams and roles, not just tasks.**
-  - Reallocate headcount and redefine roles around the new, faster unit of work (e.g., fewer reviewers, faster iteration loops, merged responsibilities).
-  - Without this, faster individual output simply creates idle capacity rather than enterprise throughput.
-- **Measure at the right altitude.**
-  - Track task-level productivity *and* enterprise-level financial metrics separately — and treat a gap between them as a diagnostic signal, not a paradox to explain away.
-- **Sequence the investment correctly.**
-  1. Pilot at task level to confirm tool efficacy (this is the easy, already-proven part).
-  2. Redesign the surrounding workflow and org structure *before* scaling.
-  3. Scale investment only once redesign is in place — spend follows redesign, not the other way around.
-
-**Bottom line:** AI is not failing to deliver productivity. Most organizations are failing to restructure themselves to receive it. The leaders who will show real 2026 ROI are not the ones who spent the most — they are the ones who redesigned the most.
-
----
-
-## Tools Used
-
-- **Tableau** — interactive dashboard design and data visualization
-- **Markdown** — case study authorship and documentation
-
-## Sources
-
-- Stanford HAI — AI Index / productivity research
-- McKinsey — enterprise generative AI adoption and ROI research
+[LinkedIn](https://www.linkedin.com/in/-bryanalbert/) · inqbryanalbert@outlook.com ·
+[Tableau Public](https://public.tableau.com/app/profile/bryan.albert4640/) ·
+[GitHub](https://github.com/bryan570)
